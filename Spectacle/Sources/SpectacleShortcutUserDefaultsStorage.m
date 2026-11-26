@@ -23,7 +23,12 @@
 {
   NSUserDefaults *userDefaults = [NSUserDefaults standardUserDefaults];
   for (SpectacleShortcut *shortcut in shortcuts) {
-    NSData *shortcutData = [NSKeyedArchiver archivedDataWithRootObject:shortcut];
+    NSError *error;
+    NSData *shortcutData = [NSKeyedArchiver archivedDataWithRootObject:shortcut requiringSecureCoding:YES error:&error];
+    if (!shortcutData) {
+      NSLog(@"Unable to archive shortcut %@: %@", shortcut.shortcutName, error);
+      continue;
+    }
     NSString *shortcutName = shortcut.shortcutName;
     if (![shortcutData isEqualToData:[userDefaults dataForKey:shortcutName]]) {
       [userDefaults setObject:shortcutData forKey:shortcutName];
@@ -65,7 +70,14 @@
 {
   NSMutableArray<SpectacleShortcut *> *shortcuts = [NSMutableArray new];
   for (NSData *shortcutData in dictionary.allValues) {
-    SpectacleShortcut *shortcut = [NSKeyedUnarchiver unarchiveObjectWithData:shortcutData];
+    NSError *error;
+    SpectacleShortcut *shortcut = [NSKeyedUnarchiver unarchivedObjectOfClass:[SpectacleShortcut class]
+                                                                    fromData:shortcutData
+                                                                       error:&error];
+    if (!shortcut) {
+      NSLog(@"Unable to unarchive shortcut: %@", error);
+      continue;
+    }
     [shortcuts addObject:[shortcut copyWithShortcutAction:action]];
   }
   return shortcuts;

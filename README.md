@@ -85,15 +85,13 @@ Most applications built with the Cocoa frameworks can be readily manipulated via
 
 ## Building and running
 
-Spectacle uses [Carthage][5]. Before building Spectacle in Xcode run:
-
-    $ carthage bootstrap --platform Mac
-
-Once Carthage builds Spectacle's dependencies open the Xcode project:
+Spectacle requires macOS 27 on Apple Silicon and Xcode 27 or later. Test dependencies are managed with Swift Package Manager and are resolved automatically by Xcode. Open the Xcode project:
 
     $ open Spectacle.xcodeproj
 
-After Xcode finishes loading the workspace press &#8984;R to run Spectacle.
+After Xcode finishes loading the project press &#8984;R to run Spectacle, or &#8984;U to run the specs. From the command line:
+
+    $ xcodebuild -project Spectacle.xcodeproj -scheme Spectacle test
 
 # License
 
@@ -105,4 +103,3 @@ Spectacle should be accompanied by a LICENSE file containing the license relevan
 [2]: https://s3.amazonaws.com/spectacle/downloads/Spectacle+0.7.zip
 [3]: http://support.apple.com/kb/ht1343
 [4]: https://developer.apple.com/library/mac/documentation/Accessibility/Conceptual/AccessibilityMacOSX/OSXAXmodel.html
-[5]: https://github.com/Carthage/Carthage

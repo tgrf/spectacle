@@ -2,9 +2,6 @@
 /* Class = "NSMenuItem"; title = "Redo"; ObjectID = "187-7k-0Ct"; */
 "187-7k-0Ct.title" = "Rehacer";
 
-/* Class = "NSMenuItem"; title = "Check for Updates..."; ObjectID = "2sj-vF-eSL"; */
-"2sj-vF-eSL.title" = "Chequear actualizaciones...";
-
 /* Class = "NSMenuItem"; title = "Next Third"; ObjectID = "7HO-L3-O6Q"; */
 "7HO-L3-O6Q.title" = "Tercer próximo";
 
@@ -65,8 +62,8 @@
 /* Class = "NSMenuItem"; title = "Bottom Half"; ObjectID = "huV-Gw-lbX"; */
 "huV-Gw-lbX.title" = "Mitad inferior";
 
-/* Class = "NSButtonCell"; title = "Open System Preferences"; ObjectID = "iPl-AT-Pei"; */
-"iPl-AT-Pei.title" = "Abrir preferencias de sistema";
+/* Class = "NSButtonCell"; title = "Open System Settings"; ObjectID = "iPl-AT-Pei"; */
+"iPl-AT-Pei.title" = "Abrir Configuración del Sistema";
 
 /* Class = "NSMenuItem"; title = "Undo"; ObjectID = "l9O-0B-fjp"; */
 "l9O-0B-fjp.title" = "Deshacer";
@@ -83,8 +80,8 @@
 /* Class = "NSMenuItem"; title = "for an hour"; ObjectID = "qpo-5w-ZIY"; */
 "qpo-5w-ZIY.title" = "Por una hora";
 
-/* Class = "NSTextFieldCell"; title = "Grant access to this application in System Preferences."; ObjectID = "ruu-yJ-Q1F"; */
-"ruu-yJ-Q1F.title" = "Permitir el acceso a esta aplicación en Preferencias del sistema.";
+/* Class = "NSTextFieldCell"; title = "Grant access to this application in System Settings."; ObjectID = "ruu-yJ-Q1F"; */
+"ruu-yJ-Q1F.title" = "Permitir el acceso a esta aplicación en Configuración del Sistema.";
 
 /* Class = "NSMenuItem"; title = "Center"; ObjectID = "xJu-Uo-nZw"; */
 "xJu-Uo-nZw.title" = "Centro";

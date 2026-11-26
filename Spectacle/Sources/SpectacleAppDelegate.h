@@ -50,6 +50,6 @@
 - (IBAction)disableOrEnableShortcutsForAnHour:(id)sender;
 - (IBAction)disableOrEnableShortcutsForApplication:(id)sender;
 
-- (IBAction)openSystemPreferences:(id)sender;
+- (IBAction)openSystemSettings:(id)sender;
 
 @end
